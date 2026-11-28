@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # keyword-density-report
 
@@ -20,6 +20,8 @@ biblioteca padrão do Python.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -118,6 +120,24 @@ melhor.
 
 Generalização do critério de densidade usado no processo editorial de
 [lucasferrazseo.com](https://lucasferrazseo.com).
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (verbete do glossário da Lucas Ferraz SEO): o que é palavra-chave, os tipos e o que o Google diz sobre repetição.
+- [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (ferramenta on-line gratuita da Lucas Ferraz SEO): cole o texto no navegador e veja palavras, bigramas e trigramas, com stopwords descartadas.
+- [Pesquisa de palavras-chave pelo que o cliente digita](https://lucasferrazseo.com/blog/seo-estrategico/pesquisa-de-palavras-chave/) (artigo do blog da Lucas Ferraz SEO): pesquisa de palavras-chave sem ferramenta paga: frases do cliente, sugestões do Google e o relatório do Search Console.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI que compara o top 10 de duas ou mais buscas para dizer se uma página atende todas.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI que aponta seis construções estruturais comuns em texto em português gerado por máquina.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima a largura do title e da meta description em pixels.
 
 ## Como contribuir
 

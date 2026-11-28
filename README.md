@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # keyword-density-report
 
@@ -24,6 +24,8 @@ have been filtered out.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -123,6 +125,24 @@ tends to produce worse text, not better.
 
 A generalization of the density criterion used in the editorial process
 of [lucasferrazseo.com](https://lucasferrazseo.com).
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (glossary entry, Lucas Ferraz SEO): what a keyword is, its types and what Google says about repetition.
+- [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (free online tool, Lucas Ferraz SEO): paste a text in the browser and see words, bigrams and trigrams, with stopwords removed.
+- [Pesquisa de palavras-chave pelo que o cliente digita](https://lucasferrazseo.com/blog/seo-estrategico/pesquisa-de-palavras-chave/) (article on the Lucas Ferraz SEO blog): keyword research without paid tools: customer phrases, Google suggestions and the Search Console report.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI that compares the top 10 of two or more searches to tell whether one page can serve them.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI that flags six structural constructions common in machine-generated Brazilian Portuguese prose.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI that estimates title and meta description width in pixels.
 
 ## Contributing
 
