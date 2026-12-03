@@ -17,8 +17,28 @@ The stopword list is specific to Brazilian Portuguese (pt-BR). On texts in
 other languages, the n-gram lists will include function words that should
 have been filtered out.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line keyword density report for Brazilian Portuguese texts |
+| Who it is for | Writers, editors and SEO professionals who review Brazilian Portuguese texts |
+| Problem it solves | Shows whether a keyword is repeated mechanically and what the text is actually about beyond the keyword you had in mind |
+| What it checks | Exact-phrase density, word coverage for keywords of 4+ words, warning above 2%, top bigrams and trigrams without pt-BR stopwords |
+| Input | Text file or standard input, with an optional --kw keyword |
+| Output | Terminal report |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally |
+| Report language | Brazilian Portuguese |
+| Limitations | Keyword density is at best a weak relevance signal, and the stopword list only fits Brazilian Portuguese |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (in Brazilian Portuguese) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [How it works](#how-it-works)
 - [Requirements](#requirements)
 - [Installation](#installation)

@@ -13,8 +13,28 @@ biblioteca padrão do Python.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando de densidade de palavra-chave para textos em português do Brasil |
+| Para quem é | Redatores, editores e profissionais de SEO que revisam textos em português do Brasil |
+| Problema que resolve | Mostra se a palavra-chave está repetida de forma mecânica e do que o texto trata de fato, além da palavra-chave pensada |
+| O que verifica | Densidade da frase exata, cobertura de palavras para keywords de 4+ palavras, aviso acima de 2%, bigramas e trigramas mais frequentes sem stopwords do pt-BR |
+| Entrada | Arquivo de texto ou entrada padrão, com a palavra-chave opcional em --kw |
+| Saída | Relatório no terminal |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente |
+| Idioma do relatório | Português do Brasil |
+| Limitações | Densidade de keyword é, na melhor das hipóteses, um sinal fraco de relevância, e a lista de stopwords só serve para o português do Brasil |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versão online | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Como funciona](#como-funciona)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)

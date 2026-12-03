@@ -17,8 +17,28 @@ La lista de stopwords es específica del portugués de Brasil (pt-BR). En
 textos en otros idiomas, las listas de n-gramas incluirán palabras
 funcionales que deberían haberse filtrado.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos de densidad de palabras clave para textos en portugués de Brasil |
+| Para quién es | Redactores, editores y profesionales de SEO que revisan textos en portugués de Brasil |
+| Problema que resuelve | Muestra si la palabra clave se repite de forma mecánica y de qué trata de verdad el texto, más allá de la palabra clave prevista |
+| Qué verifica | Densidad de la frase exacta, cobertura de palabras para palabras clave de 4+ palabras, aviso por encima del 2%, bigramas y trigramas más frecuentes sin stopwords del pt-BR |
+| Entrada | Archivo de texto o entrada estándar, con la palabra clave opcional en --kw |
+| Salida | Informe en la terminal |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | La densidad de palabra clave es, en el mejor de los casos, una señal débil de relevancia, y la lista de stopwords solo sirve para el portugués de Brasil |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versión en línea | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (en portugués de Brasil) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Cómo funciona](#cómo-funciona)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
