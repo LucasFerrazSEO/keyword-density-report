@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "keyword-density-report"
+abstract: "Keyword density checker for Brazilian Portuguese: density, coverage and top bigrams and trigrams with pt-BR stopwords. Python CLI, standard library only, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/keyword-density-report"
+url: "https://lucasferrazseo.com/glossario/palavra-chave/"
+keywords:
+  - brazilian-portuguese
+  - cli
+  - content-audit
+  - keyword-analysis
+  - keyword-density
+  - n-grams
+  - nlp
+  - portuguese
+  - python
+  - seo

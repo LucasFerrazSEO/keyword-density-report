@@ -11,6 +11,8 @@ más frecuentes (sin stopwords), para que vea de qué trata realmente el texto
 más allá de la palabra clave que tenía en mente. Se ejecuta localmente y usa
 solo la biblioteca estándar de Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La lista de stopwords es específica del portugués de Brasil (pt-BR). En
 textos en otros idiomas, las listas de n-gramas incluirán palabras
 funcionales que deberían haberse filtrado.

@@ -11,6 +11,8 @@ removed), so you can see what the text is actually about beyond the
 keyword you had in mind. It runs locally with the Python standard library
 only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The stopword list is specific to Brazilian Portuguese (pt-BR). On texts in
 other languages, the n-gram lists will include function words that should
 have been filtered out.

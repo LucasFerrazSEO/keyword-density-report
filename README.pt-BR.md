@@ -11,6 +11,8 @@ frequentes (tirando stopwords), para ver do que o texto realmente fala,
 além da keyword que você tinha em mente. Roda localmente, só com a
 biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Como funciona](#como-funciona)
