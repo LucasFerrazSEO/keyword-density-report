@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Densidade de keyword é, na melhor das hipóteses, um sinal fraco de relevância, e a lista de stopwords só serve para o português do Brasil |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Versão online | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 

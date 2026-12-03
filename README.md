@@ -32,7 +32,7 @@ have been filtered out.
 | Report language | Brazilian Portuguese |
 | Limitations | Keyword density is at best a weak relevance signal, and the stopword list only fits Brazilian Portuguese |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | Online version | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (in Brazilian Portuguese) |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
