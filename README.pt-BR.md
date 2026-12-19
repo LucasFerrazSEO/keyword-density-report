@@ -11,7 +11,7 @@ frequentes (tirando stopwords), para ver do que o texto realmente fala,
 além da keyword que você tinha em mente. Roda localmente, só com a
 biblioteca padrão do Python.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Densidade de keyword é, na melhor das hipóteses, um sinal fraco de relevância, e a lista de stopwords só serve para o português do Brasil |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Versão online | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
@@ -145,11 +145,9 @@ Generalização do critério de densidade usado no processo editorial de
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (verbete do glossário da Lucas Ferraz SEO): o que é palavra-chave, os tipos e o que o Google diz sobre repetição.
 - [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (ferramenta on-line gratuita da Lucas Ferraz SEO): cole o texto no navegador e veja palavras, bigramas e trigramas, com stopwords descartadas.
-- [Pesquisa de palavras-chave pelo que o cliente digita](https://lucasferrazseo.com/blog/seo-estrategico/pesquisa-de-palavras-chave/) (artigo do blog da Lucas Ferraz SEO): pesquisa de palavras-chave sem ferramenta paga: frases do cliente, sugestões do Google e o relatório do Search Console.
 
 ## Repositórios relacionados
 

@@ -11,7 +11,7 @@ removed), so you can see what the text is actually about beyond the
 keyword you had in mind. It runs locally with the Python standard library
 only.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The stopword list is specific to Brazilian Portuguese (pt-BR). On texts in
 other languages, the n-gram lists will include function words that should
@@ -32,7 +32,7 @@ have been filtered out.
 | Report language | Brazilian Portuguese |
 | Limitations | Keyword density is at best a weak relevance signal, and the stopword list only fits Brazilian Portuguese |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | Online version | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (in Brazilian Portuguese) |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
@@ -150,11 +150,9 @@ of [lucasferrazseo.com](https://lucasferrazseo.com).
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (glossary entry, Lucas Ferraz SEO): what a keyword is, its types and what Google says about repetition.
 - [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (free online tool, Lucas Ferraz SEO): paste a text in the browser and see words, bigrams and trigrams, with stopwords removed.
-- [Pesquisa de palavras-chave pelo que o cliente digita](https://lucasferrazseo.com/blog/seo-estrategico/pesquisa-de-palavras-chave/) (article on the Lucas Ferraz SEO blog): keyword research without paid tools: customer phrases, Google suggestions and the Search Console report.
 
 ## Related repositories
 

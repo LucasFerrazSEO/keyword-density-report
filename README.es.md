@@ -11,7 +11,7 @@ más frecuentes (sin stopwords), para que vea de qué trata realmente el texto
 más allá de la palabra clave que tenía en mente. Se ejecuta localmente y usa
 solo la biblioteca estándar de Python.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 La lista de stopwords es específica del portugués de Brasil (pt-BR). En
 textos en otros idiomas, las listas de n-gramas incluirán palabras
@@ -32,7 +32,7 @@ funcionales que deberían haberse filtrado.
 | Idioma del informe | Portugués de Brasil |
 | Limitaciones | La densidad de palabra clave es, en el mejor de los casos, una señal débil de relevancia, y la lista de stopwords solo sirve para el portugués de Brasil |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Versión en línea | [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (en portugués de Brasil) |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
@@ -152,11 +152,9 @@ de [lucasferrazseo.com](https://lucasferrazseo.com).
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (entrada del glosario de Lucas Ferraz SEO): qué es una palabra clave, sus tipos y lo que dice Google sobre la repetición.
 - [Densidade de palavras-chave](https://lucasferrazseo.com/ferramentas/densidade-de-palavras-chave/) (herramienta en línea gratuita de Lucas Ferraz SEO): pegue el texto en el navegador y vea palabras, bigramas y trigramas, sin stopwords.
-- [Pesquisa de palavras-chave pelo que o cliente digita](https://lucasferrazseo.com/blog/seo-estrategico/pesquisa-de-palavras-chave/) (artículo del blog de Lucas Ferraz SEO): investigación de palabras clave sin herramientas de pago: frases del cliente, sugerencias de Google y el informe de Search Console.
 
 ## Repositorios relacionados
 
